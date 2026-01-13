@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Freshstream Aquacare RO Service</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{margin:0;font-family:Arial;background:#f4f9ff;}
+header{background:#0077cc;color:white;padding:15px;text-align:center;}
+nav a{color:white;margin:10px;text-decoration:none;font-weight:bold;}
+section{padding:40px;}
+.btn{background:#25d366;color:white;padding:12px 20px;border-radius:5px;text-decoration:none;}
+footer{background:#0077cc;color:white;text-align:center;padding:15px;}
+</style>
+</head>
+
+<body>
+<header>
+<h2>freshstream Aquacare RO Service</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="amc.html">AMC</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section>
+<h1>Pure Water. Trusted RO Service.</h1>
+<p>Professional RO Service in Chennai, Kumbakonam & Thanjavur</p>
+<a class="btn" href="tel:8056578755">Call Now</a>
+<a class="btn" href="https://wa.me/918056578755">WhatsApp</a>
+</section>
+
+<footer>
+© 2026 Tristream Aquacare RO Service
+</footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><title>About Us</title></head>
+<body>
+<h2>About Freshstream Aquacare</h2>
+<p>
+We are a trusted RO water purifier service provider offering
+installation, repair, maintenance, and AMC services.
+Our mission is to deliver safe drinking water to every home.
+</p>
+<p><b>Service Areas:</b> Chennai, Kumbakonam, Thanjavur</p>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><title>RO Services</title></head>
+<body>
+<h2>Our RO Services</h2>
+<ul>
+<li>RO Installation</li>
+<li>RO Repair & Maintenance</li>
+<li>Filter Replacement</li>
+<li>AMC Services</li>
+<li>All Brand RO Service</li>
+</ul>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><title>RO Installation</title></head>
+<body>
+<h2>RO Installation Service</h2>
+<p>
+Expert RO installation service for homes and offices.
+We install all brands with warranty support.
+</p>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><title>RO Repair</title></head>
+<body>
+<h2>RO Repair Service</h2>
+<p>
+Fast and affordable RO repair services.
+Membrane, motor, pump, and filter issues fixed.
+</p>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><title>AMC Plans</title></head>
+<body>
+<h2>Annual Maintenance Contract (AMC)</h2>
+<ul>
+<li>Basic AMC – ₹999/year</li>
+<li>Standard AMC – ₹1499/year</li>
+<li>Premium AMC – ₹1999/year</li>
+</ul>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><title>Brands We Service</title></head>
+<body>
+<h2>Brands We Service</h2>
+<ul>
+<li>Kent</li>
+<li>Aquaguard</li>
+<li>Pureit</li>
+<li>Livpure</li>
+<li>Blue Star</li>
+<li>All Local RO Brands</li>
+</ul>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><title>Service Areas</title></head>
+<body>
+<h2>Our Service Areas</h2>
+<ul>
+<li>Chennai</li>
+<li>Kumbakonam</li>
+<li>Thanjavur</li>
+</ul>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><title>Contact Us</title></head>
+<body>
+<h2>Contact Freshstream Aquacare</h2>
+<p>📞 Mobile: 8056578755</p>
+<p>📍 Chennai | Kumbakonam | Thanjavur</p>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head><title>Book RO Service</title></head>
+<body>
+<h2>Book RO Service</h2>
+<form>
+<input type="text" placeholder="Your Name"><br><br>
+<input type="text" placeholder="Mobile Number"><br><br>
+<select>
+<option>Installation</option>
+<option>Repair</option>
+<option>AMC</option>
+</select><br><br>
+<button>Submit</button>
+</form>
+</body>
+</html>
